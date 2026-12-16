@@ -96,7 +96,7 @@ Meu nome é Emmanuel Azevedo, tenho 20 anos e moro atualmente em São Paulo. Con
     title="Spring"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" 
   />
 <img 
   align="left" 
@@ -104,7 +104,7 @@ Meu nome é Emmanuel Azevedo, tenho 20 anos e moro atualmente em São Paulo. Con
   title="NODE.JS"
   width="30px" 
   style="padding-right: 10px;" 
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original.svg" />
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/node.js/node.js-original.svg" />
 
 <img 
     align="left" 
