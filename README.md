@@ -133,7 +133,7 @@ Meu nome é Emmanuel Azevedo, tenho 20 anos e moro atualmente em São Paulo. Con
       align="left" 
       alt="GitHub Stats" 
       height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?  username=EmmanuelAzevedo11&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmmanuelAzevedo11&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
 
 </p>
