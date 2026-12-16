@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Meu nome é Emmanuel Azevedo, tenho 20 anos e moro atualmente em São Paulo. Concluí o ensino superior Tecnólogo em Análise e Desenvolvimento de Sistemas na Fatec. Tornei a programação e o desenvolvimento de aplicações um hobby em minha vida, se desejar, você pode me incontrar no linkedin: "(www.linkedin.com/in/emmanuel-azevedo-2a605226a)" e entrar em contato comigo!
+Meu nome é Emmanuel Azevedo, tenho 20 anos e moro atualmente em São Paulo. Concluí o ensino superior Tecnólogo em Análise e Desenvolvimento de Sistemas na Fatec. Tornei a programação e o desenvolvimento de aplicações um hobby em minha vida, se desejar, você pode me incontrar no linkedin: "www.linkedin.com/in/emmanuel-azevedo-2a605226a" e entrar em contato comigo!
 
 <p align="left">
     <a href="https://github.com/EmmanuelAzevedo11?tab=repositories&sort=stargazers">
