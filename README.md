@@ -56,6 +56,7 @@ Meu nome é Emmanuel Azevedo, tenho 20 anos e moro atualmente em São Paulo. Con
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+>
 
 <img 
     align="left" 
